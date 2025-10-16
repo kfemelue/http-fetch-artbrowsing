@@ -1,0 +1,27 @@
+body {
+    display: flex;
+}
+
+main {
+    text-align: center;
+    justify-content: center;
+}
+
+#art-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.artwork {
+    text-align: center;
+    justify-content: center;
+    width: 33%;
+    height: 33%;
+}
+
+.thumbnail-image {
+    height : 70%;
+    width: 50%;
+}
+
