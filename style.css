@@ -1,26 +1,46 @@
 body {
-    display: flex;
+    display: grid;
+    grid-template-columns: auto;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
 }
 
 main {
+    display: grid;
+    grid-template-columns: auto;
     text-align: center;
-    justify-content: center;
+    align-self: center;
+}
+
+section {
+    justify-self: center;
+    box-sizing: border-box;
 }
 
 #art-container {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    box-sizing: border-box;
+    width: 90vw;
+    height: 80vh;
 }
 
 .artwork {
     text-align: center;
     justify-content: center;
-    width: 33%;
-    height: 33%;
+    padding: 5%;
+    margin: 5%;
+    border-style: solid;
+    border-width: 2%;
+    border-radius: 1%;
 }
 
 .thumbnail-image {
-    height : 50%;
-    width: 50%;
+    width: auto;
+    height: auto;
+    padding: 3%;
+    max-height: 60%;
+    max-width: 80%;
+    border-style: solid;
+    border-width: 2%;
 }
